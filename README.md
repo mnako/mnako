@@ -1,7 +1,5 @@
 ### 👋
 
-I am a Tokyo-based (Permanent Resident) staff-plus engineer with 10+ years of experience in building highly performant distributed systems and tech leadership.
-
 I maintain the open-source Golang library for parsing MIME emails: [Letters, or how to parse emails in Go](https://github.com/go-letters/letters)
 
 If you work on systems using Japanese kanji characters, you might find the [Japanese K/Hanzi Writer Data](https://github.com/mnako/hanzi-writer-data-ja) repo useful as well.
